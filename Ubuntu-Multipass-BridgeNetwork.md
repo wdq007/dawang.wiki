@@ -10,8 +10,10 @@ multipass launch --name dw
 ```
 
 [Using VirtualBox in Multipass on Windows](https://multipass.run/docs/using-virtualbox-in-multipass-windows):
-`multipass set local.driver=virtualbox` 
-`PS> & $env:USERPROFILE\Downloads\PSTools\PsExec.exe -s -i $env:VBOX_MSI_INSTALL_PATH\VirtualBox.exe`
+```
+multipass set local.driver=virtualbox
+PS> & $env:USERPROFILE\Downloads\PSTools\PsExec.exe -s -i $env:VBOX_MSI_INSTALL_PATH\VirtualBox.exe
+```
 
 ## Nework
 
