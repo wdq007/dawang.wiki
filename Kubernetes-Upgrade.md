@@ -1,4 +1,6 @@
 
+Check upgrade version
+
 ```
 bob@dawang-ubuntu-01:~$ apt-cache madison kubeadm
 kubeadm |  1.21.1-00 | https://apt.kubernetes.io kubernetes-xenial/main amd64 Packages
@@ -7,7 +9,7 @@ kubeadm | 1.19.11-00 | https://apt.kubernetes.io kubernetes-xenial/main amd64 Pa
 
 ```
 
-On all nodes
+upgrade kubeadm on all nodes 
 
 ```
 # replace x in 1.21.x-00 with the latest patch version
@@ -27,7 +29,10 @@ sudo kubeadm upgrade plan
 sudo kubeadm upgrade apply v1.21.1
 # On nodes
 sudo kubeadm upgrade node   
+```
 
+Upgrade kubelet
+```
 # upgrade kubelet 
 # On all nodes
 kubectl drain dawang-ubuntu-01 --ignore-daemonsets
