@@ -8,6 +8,7 @@ kubeadm | 1.19.11-00 | https://apt.kubernetes.io kubernetes-xenial/main amd64 Pa
 ```
 
 On all nodes
+
 ```
 # replace x in 1.21.x-00 with the latest patch version
 sudo apt-mark unhold kubeadm && \
@@ -19,7 +20,7 @@ sudo apt-get update && \
 sudo apt-get install -y --allow-change-held-packages kubeadm=1.21.1-00
 ```
 
-##
+```
 kubeadm version
 # on control panel
 sudo kubeadm upgrade plan
@@ -45,6 +46,6 @@ kubectl uncordon dawang-ubuntu-02
 kubectl uncordon dawang-ubuntu-03
 
 kubectl get nodes
-
+```
 
 
