@@ -31,7 +31,7 @@ sudo kubeadm upgrade apply v1.21.1
 sudo kubeadm upgrade node   
 ```
 
-Upgrade kubelet
+upgrade kubelet
 ```
 # upgrade kubelet 
 # On all nodes
@@ -50,7 +50,16 @@ kubectl uncordon dawang-ubuntu-01
 kubectl uncordon dawang-ubuntu-02
 kubectl uncordon dawang-ubuntu-03
 
+```
+
+check status
+```
 kubectl get nodes
 ```
 
+## Update OS
 
+```
+
+
+```
