@@ -30,6 +30,9 @@ sudo kubeadm upgrade apply v1.21.1
 # On nodes
 sudo kubeadm upgrade node   
 ```
+update network
+
+- update flannel
 
 upgrade kubelet
 ```
@@ -60,6 +63,17 @@ kubectl get nodes
 ## Update OS
 
 ```
+# Hold kubernetes from upgrading
+sudo apt-mark hold kubeadm kubelet kubectl
 
+# Upgrade node
+kubectl drain k8s-node-1 --ignore-daemonsets
+sudo apt update && sudo apt upgrade -y # Be careful about container runtime (e.g., docker) upgrade.
+
+# Reboot node if necessary
+sudo reboot
+
+# Make worker node reschedulable
+kubectl uncordon k8s-node-1
 
 ```
