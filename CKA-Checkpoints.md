@@ -20,3 +20,8 @@ Container runtime, kubeadm,kubectl,kubelet
 https://github.com/alijahnas/CKA-practice-exercises/blob/master/networking.md
 ```
  
+
+```
+Important Instructions: CKA and CKAD
+https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad
+```
